@@ -10,12 +10,21 @@
   line-height: 150%;
   font-family: "Rubik", sans-serif;
 }
+
+#about p {
+  padding-bottom: 40px;
+}
+
 body {
   background-image: url(assets/bg2.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
+}
+
+section + section {
+  margin-top: 64px;
 }
 
 #page .proxima {
@@ -35,6 +44,7 @@ body {
 #turismo .vermelho {
   color: red;
   font-weight: bolder;
+  margin-top: 64px;
 }
 
 img {
