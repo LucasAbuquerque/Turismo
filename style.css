@@ -11,9 +11,11 @@
   font-family: "Rubik", sans-serif;
 }
 body {
+  background-image: url(assets/bg2.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
+  background-attachment: fixed;
 }
 
 #page .proxima {
